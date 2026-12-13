@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 6 – Building Permit Form | My Web Development Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <p class="eyebrow">A little creativity, a lot of learning</p>
+  <h1>My Web Development <span>Portfolio</span> ✿</h1>
+  <p>My HTML and CSS activities in a soft pastel theme</p>
+</header>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="exercise1.html">Exercise 1</a>
+<a href="exercise2.html">Exercise 2</a>
+<a href="exercise3.html">Exercise 3</a>
+<a href="exercise4.html">Exercise 4</a>
+<a href="exercise5.html">Exercise 5</a>
+<a href="exercise6.html" aria-current="page">Exercise 6</a>
+<a href="exercise7.html">Exercise 7</a>
+<a href="exercise8.html">Exercise 8</a>
+</nav>
+<main class="container">
+<section class="panel exercise-content"><span class="exercise-label">EXERCISE 6</span>
+<form action="#" method="post">
+<table border="1" cellpadding="9" cellspacing="1">
+
+<tr><td colspan="4">Republic of the Philippines</td></tr>
+<tr><th colspan="4">MINISTRY OF PUBLIC WORKS</th></tr>
+<tr><th colspan="4">OFFICE OF THE BUILDING OFFICIALS</th></tr>
+<tr><th colspan="4">CALBAYOG CITY - 
+SAMAR</th></tr>
+</th></tr>
+<tr><td colspan="4">DISTRICT/CITY MUNICIPALITY &nbsp; | &nbsp; AREA CODE: 08-90</td></tr>
+<tr><th colspan="4">BUILDING PERMIT</th></tr>
+
+<tr>
+  <td>Application No.<br><input type="text" name="application_no" size="14"></td>
+  <td>Permit No.<br><input type="text" name="permit_no" size="14"></td>
+  <td>Date of Application<br><input type="date" name="date_application" required></td>
+  <td>Date Issued<br><input type="date" name="date_issued"></td>
+</tr>
+<tr>
+  <td colspan="4">
+    <input type="radio" name="type" value="original" checked> 1 Original &nbsp;&nbsp;
+    <input type="radio" name="type" value="renewal"> 2 Renewal
+  </td>
+</tr>
+
+<tr><th colspan="4">BOX 1 (TO BE ACCOMPLISHED BY DESIGNING ARCHITECT/CIVIL ENGINEER IN PRINT)</th></tr>
+
+<tr><td colspan="4"><b>NAME OF OWNER/APPLICANT</b> (Last Name, First Name, M.I.)</td></tr>
+<tr>
+  <td>Last Name<br><input type="text" name="last_name" required></td>
+  <td>First Name<br><input type="text" name="first_name" required></td>
+  <td>M.I.<br><input type="text" name="mi" size="2" maxlength="2"></td>
+  <td>Tax Acct. No.<br><input type="text" name="tax_acct_no"></td>
+</tr>
+<tr>
+  <td colspan="2">For Construction Owned<br>
+    <select name="construction_owned">
+      <option value="">-- Select --</option>
+      <option>Private</option>
+      <option>Government</option>
+      <option>Government-owned / controlled corporation</option>
+    </select>
+  </td>
+  <td>Form of Ownership<br>
+    <select name="ownership">
+      <option value="">-- Select --</option>
+      <option>Individual</option>
+      <option>Partnership</option>
+      <option>Corporation</option>
+      <option>Cooperative</option>
+    </select>
+  </td>
+  <td>Main Economic Activity / Kind of Business<br><input type="text" name="business"></td>
+</tr>
+
+<tr><th colspan="4">ADDRESS (No., Street, Barangay, City/Municipality)</th></tr>
+<tr>
+  <td>No.<br><input type="text" name="addr_no" size="8"></td>
+  <td>Street<br><input type="text" name="addr_street"></td>
+  <td>Barangay<br><input type="text" name="addr_brgy"></td>
+  <td>City/Municipality<br><input type="text" name="addr_city" value="Calbayog City"></td>
+</tr>
+<tr>
+  <td colspan="4">Telephone No.<br>
+    <input type="tel" name="phone" pattern="[0-9+\-\s()]{7,}" placeholder="09XX XXX XXXX">
+  </td>
+</tr>
+
+<tr><th colspan="4">LOCATION OF CONSTRUCTION (No., Street, Barangay, City/Municipality)</th></tr>
+<tr>
+  <td>No.<br><input type="text" name="loc_no" size="8"></td>
+  <td>Street<br><input type="text" name="loc_street"></td>
+  <td>Barangay<br><input type="text" name="loc_brgy"></td>
+  <td>City/Municipality<br><input type="text" name="loc_city" value="Calbayog City"></td>
+</tr>
+
+<tr><th colspan="4">SCOPE OF WORK</th></tr>
+<tr><td colspan="4">
+  <table cellpadding="3">
+    <tr><td><input type="checkbox" name="scope" value="1"> 1</td><td>New Construction</td></tr>
+    <tr><td><input type="checkbox" name="scope" value="2"> 2</td><td>Addition of <input type="text" name="scope_2_text" size="20"></td></tr>
+    <tr><td><input type="checkbox" name="scope" value="3"> 3</td><td>Repair of <input type="text" name="scope_3_text" size="20"></td></tr>
+    <tr><td><input type="checkbox" name="scope" value="4"> 4</td><td>Renovation of <input type="text" name="scope_4_text" size="20"></td></tr>
+    <tr><td><input type="checkbox" name="scope" value="5"> 5</td><td>Demolition of <input type="text" name="scope_5_text" size="20"></td></tr>
+    <tr><td><input type="checkbox" name="scope" value="6"> 6</td><td>Others (specify) <input type="text" name="scope_6_text" size="20"></td></tr>
+    <tr><td><input type="checkbox" name="scope" value="7"> 7</td><td>Others (specify) <input type="text" name="scope_7_text" size="20"></td></tr>
+  </table>
+</td></tr>
+
+<tr><th colspan="4">USE OR TYPE OF OCCUPANCY</th></tr>
+<tr>
+  
+  <td colspan="2">
+    <table cellpadding="2">
+      <tr><th colspan="2">RESIDENTIAL</th></tr>
+      <tr><td><input type="checkbox" name="occ" value="11"> 11</td><td>Single</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="12"> 12</td><td>Duplex</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="13"> 13</td><td>Rowhouse/Accesoria</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="10"> 10</td><td>Others (specify) <input type="text" name="occ_10_text" size="18"></td></tr>
+
+      <tr><th colspan="2">COMMERCIAL</th></tr>
+      <tr><td><input type="checkbox" name="occ" value="21"> 21</td><td>Bank</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="22"> 22</td><td>Store</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="23"> 23</td><td>Hotel/Motel, etc.</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="24"> 24</td><td>Office Condominium/Business Office Building</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="25"> 25</td><td>Restaurant, etc.</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="26"> 26</td><td>Shop (e.g. Dress, Tailoring, Barber Shop, etc.)</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="27"> 27</td><td>Gasoline Station</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="29"> 29</td><td>Market</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="30"> 30</td><td>Dormitory or Other Lodging House</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="20"> 20</td><td>Others (specify) <input type="text" name="occ_20_text" size="18"></td></tr>
+
+      <tr><th colspan="2">OTHER CONSTRUCTION</th></tr>
+      <tr><td><input type="checkbox" name="occ" value="60"> 60</td><td>Others (specify) <input type="text" name="occ_60_text" size="18"></td></tr>
+
+      <tr><th colspan="2">STREET FURNITURE, LANDSCAPING &amp; SIGNBOARDS</th></tr>
+      <tr><td><input type="checkbox" name="occ" value="71"> 71</td><td>Parks, Plazas, Monuments, Pool, Plant Boxes, etc.</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="72"> 72</td><td>Sidewalks, Promenades, Terrace, Lamposts Poles, Telephone Poles, etc.</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="73"> 73</td><td>Outdoor Ads, Signboards, etc.</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="74"> 74</td><td>Fence Enclosure</td></tr>
+    </table>
+  </td>
+
+  
+  <td colspan="2">
+    <table cellpadding="2">
+      <tr><th colspan="2">INDUSTRIAL</th></tr>
+      <tr><td><input type="checkbox" name="occ" value="31"> 31</td><td>Factory/Plant</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="32"> 32</td><td>Repair Shop, Machine Shop</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="33"> 33</td><td>Refinery</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="34"> 34</td><td>Printing Press</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="35"> 35</td><td>Warehouse</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="39"> 39</td><td>Others (specify) <input type="text" name="occ_39_text" size="18"></td></tr>
+
+      <tr><th colspan="2">INSTITUTIONAL</th></tr>
+      <tr><td><input type="checkbox" name="occ" value="41"> 41</td><td>School</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="42"> 42</td><td>Church and Other Religious Structures</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="43"> 43</td><td>Hospital or Similar Structures</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="44"> 44</td><td>Welfare and Charitable Structure</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="45"> 45</td><td>Theater, Auditorium, Gymnasium, Court</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="40"> 40</td><td>Others (specify) <input type="text" name="occ_40_text" size="18"></td></tr>
+
+      <tr><th colspan="2">AGRICULTURAL</th></tr>
+      <tr><td><input type="checkbox" name="occ" value="51"> 51</td><td>Barn(s), Poultry House(s), etc.</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="52"> 52</td><td>Grain Mill</td></tr>
+      <tr><td><input type="checkbox" name="occ" value="50"> 50</td><td>Others (specify) <input type="text" name="occ_50_text" size="18"></td></tr>
+    </table>
+  </td>
+</tr>
+
+<tr>
+  <td colspan="4">
+    <input type="reset" value="Clear"> <input type="submit" value="Submit Application">
+  </td>
+</tr>
+
+</table>
+</form></section>
+<div class="back-row"><a class="back-home" href="index.html">← Back to Homepage</a></div>
+</main>
+<footer class="site-footer">
+  <p>Made with ♡ and creativity</p>
+  <p>My Web Development Portfolio · HTML &amp; External CSS</p>
+</footer>
+</body>
+</html>
